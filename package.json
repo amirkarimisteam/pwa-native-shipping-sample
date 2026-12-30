@@ -1,0 +1,23 @@
+{
+  "name": "pwa-native-shipping-sample",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small habit-tracker PWA, shipped two ways: an Android Trusted Web Activity and a Capacitor app with real camera/biometric/push plugins.",
+  "type": "module",
+  "scripts": {
+    "dev": "npx http-server -p 8080 -c-1 www",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.0.0",
+    "@capacitor/camera": "^9.0.0",
+    "@capacitor/core": "^9.0.0",
+    "@capacitor/haptics": "^9.0.0",
+    "@capacitor/ios": "^9.0.0",
+    "@capacitor/push-notifications": "^9.0.0",
+    "capacitor-native-biometric": "^4.2.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.0.0"
+  }
+}

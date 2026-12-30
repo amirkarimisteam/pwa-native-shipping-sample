@@ -1,0 +1,24 @@
+{
+  "packageId": "com.amirkarimisteam.habits.twa",
+  "host": "habits.example.com",
+  "name": "Habit Tracker",
+  "launcherName": "Habits",
+  "display": "standalone",
+  "themeColor": "#0F172A",
+  "navigationColor": "#0F172A",
+  "backgroundColor": "#0F172A",
+  "startUrl": "/",
+  "webManifestUrl": "https://habits.example.com/manifest.json",
+  "iconUrl": "https://habits.example.com/icons/icon-512.png",
+  "maskableIconUrl": "https://habits.example.com/icons/icon-512-maskable.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./android.keystore",
+    "alias": "androiddebugkey"
+  },
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "generatorApp": "bubblewrap-cli",
+  "shortcuts": [],
+  "fallbackType": "customtabs"
+}
